@@ -20,6 +20,10 @@ I am a Business & Data Analyst with more than 10 years of commercial experience 
 
 ## Featured projects
 
+### [Tourism — Sales Performance Dashboard](https://github.com/joy-ezike/tourism-sales-performance)
+
+Analyzed 4,888 customer records using SQL Server and built an interactive Tableau dashboard to compare purchase conversion across traveler segments, contact methods, and pitch durations. Recommended outreach and pitch tests for the VP of Sales.
+
 ### [Telecommunications — Customer Churn Dashboard](https://github.com/joy-ezike/telecom-customer-churn-dashboard)
 
 Interactive Tableau analysis of 7,043 customers, identifying the customer segments, contract types and service issues associated with elevated churn and revenue exposure.
